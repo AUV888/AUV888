@@ -1,8 +1,8 @@
 # 👋 Hi, I'm AUV888
 
-### 🎓 CS Student [@BUPT](https://www.bupt.edu.cn) <img src="./bupt.png" alt="BUPT" width="94" height="25"> | Previous Intern  [@Kwai](https://github.com/kwai) <img src="./kwai.png" alt="Kwai" width="25" height="25">
+### 🎓 CS Student [@BUPT](https://www.bupt.edu.cn) <img src="./bupt.png" alt="BUPT" width="94" height="25"> | Former SWE Intern  [@Kwai (Kuaishou)](https://github.com/kwai) <img src="./kwai.png" alt="Kwai" width="25" height="25">
 
-I build systems, write code, and learn by doing. Previously interning at **Kwai**, working as a Forward Deployed Engineer with Java and TypeScript, making promotions more effective. I also have a soft spot for C — it's where I feel most at home.
+I build systems, write code, and learn by doing. Formerly, I interned at **Kwai (Kuaishou)**, working as a Forward Deployed Engineer with Java and TypeScript, making promotions more effective. I also have a soft spot for C — it's where I feel most at home.
 
 ---
 
