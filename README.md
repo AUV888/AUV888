@@ -15,13 +15,15 @@ I build systems, write code, and learn by doing. Formerly, I interned at **Kwai 
 ---
 
 ## 🏗️ Projects I'm Proud Of
-### **🚀[SND (SND's Non-recursive DNS)](https://github.com/AUV888/DNS_Relay):** A simple but high performance DNS server implemented by POSIX C.
-- **Language:** POSIX C on Linux, GNU style arguments supported
-- **Performance:** **132,869 QPS**(full cache) · **9,218 QPS**(zero cache)
-- **Highlights:** Full DNS format, binary logging & parsing, zero copy optimization
-- **Reproducibility:** Step-by-step artifact evaluation provided, possible to reproduce figures within 10 minutes
-- **Evaluation:** Scored 99/100 in the course, the best performance ever seen in the cohort
+### **🚀 [SND (SND's Non-recursive DNS)](https://github.com/AUV888/DNS_Relay):** A lightweight, high-performance DNS relay server implemented in C.
 
+- **Language:** C on Linux, with GNU-style command-line arguments
+- **Platform:** Linux / WSL2 only; macOS is no longer supported because the multi-threaded version depends on Linux eBPF
+- **Performance:** **346,280 QPS** (full cache) · **9,218 QPS** (zero cache)
+- **Architecture:** Physical-core-aware multi-threading with private per-worker `SO_REUSEPORT` sockets and an eBPF `SK_REUSEPORT` selector that distributes packets independently of the 4-tuple
+- **Highlights:** Zero-allocation cache-hit fast path, DNS parsing and forwarding, sharded cache/ID tables, thread-tagged binary logging, and log parser
+- **Reproducibility:** CPU-pinned, multi-client `dnsperf` scripts and a step-by-step artifact evaluation guide; benchmark results can be reproduced quickly
+- **Evaluation:** Scored **99/100** in the course project and delivered the best performance in the cohort
 
 ---
 
