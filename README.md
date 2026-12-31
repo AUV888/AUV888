@@ -37,7 +37,7 @@ I build systems, write code, and learn by doing. Formerly, I interned at **Kwai 
 
 ## 📫 Reach Me
 
-Issues and PRs are welcome — I keep my email private.
+Please contact theAUV888@outlook.com
 
 ---
 *Building things, one commit at a time.*
